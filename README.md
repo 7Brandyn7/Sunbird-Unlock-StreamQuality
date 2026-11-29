@@ -19,5 +19,5 @@ A [Sunbird](https://github.com/sunbird-tools/sunbird) plugin/addon that unlocks 
 ### Method 1: Install via URL or Bundle (Recommended)
 1. Open **Settings → Sunbird** in your client.
 2. Navigate to the **Plugins / Addons** section.
-3. Install from the plugin URL or select the built plugin bundle file ().
-4. Enable **[Sunbird-FakeNitro]** and reload/restart if prompted.
+3. Install from the plugin URL or downlaod the JS and browse to it directly
+4. Enable **[Sunbird-Unlock-StreamQuality]** and you are good to go!
