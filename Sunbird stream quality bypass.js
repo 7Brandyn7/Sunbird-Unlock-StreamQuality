@@ -1,6 +1,6 @@
 // @description EXPERIMENTAL: makes Phoenix see full Nitro and a Tier 3 boost level, the inputs Vencord's stream quality bypass unlocks
 // @version 0.2.0
-// @author you
+// @author Prefix
 // @warning Client-side only and untested on-device. Also makes other plugins (like FakeNitro) believe you have Nitro.
 // @permissions gateway discord hooks
 
