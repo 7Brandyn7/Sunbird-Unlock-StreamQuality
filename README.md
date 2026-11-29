@@ -6,7 +6,6 @@ A [Sunbird](https://github.com/sunbird-tools/sunbird) plugin/addon that unlocks 
 
 - Unlocks higher or custom **resolution** options in the Sunbird / client UI.
 - Unlocks higher or custom **frame rate (FPS)** options beyond default presets.
-- Configurable settings under **Settings → Sunbird → [Addon Name]**.
 - Lightweight footprint with zero changes to core client binaries on disk.
 
 ## Requirements
