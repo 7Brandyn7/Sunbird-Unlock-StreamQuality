@@ -19,5 +19,5 @@ A [Sunbird](https://github.com/sunbird-tools/sunbird) plugin/addon that unlocks 
 ### Method 1: Install via URL or Bundle (Recommended)
 1. Open **Settings → Sunbird** in your client.
 2. Navigate to the **Plugins / Addons** section.
-3. Install from the plugin URL or downlaod the JS and browse to it directly
-4. Enable **[Sunbird-Unlock-StreamQuality]** and you are good to go!
+3. Install from the [plugin URL](https://github.com/7Brandyn7/Sunbird-Unlock-StreamQuality/blob/main/Sunbird%20stream%20quality%20bypass.js) or downlaod the JS and browse to it directly
+4. Enable **[Sunbird-Unlock-StreamQuality](https://github.com/7Brandyn7/Sunbird-Unlock-StreamQuality)** and you are good to go!
