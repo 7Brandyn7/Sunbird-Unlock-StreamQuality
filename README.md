@@ -15,7 +15,7 @@ A [Sunbird](https://github.com/sunbird-tools/sunbird) plugin/addon that unlocks 
 
 ## Installation
 
-### Method 1: Install via URL or Download
+### Install via URL or Download
 1. Open **Settings → Sunbird** in your client.
 2. Navigate to the **Plugins / Addons** section.
 3. Install from the [plugin URL](https://github.com/7Brandyn7/Sunbird-Unlock-StreamQuality/blob/main/Sunbird%20stream%20quality%20bypass.js) or downlaod the JS and browse to it directly
